@@ -9436,5 +9436,653 @@
 "url": "https://www.usj.co.jp/company/news/2026/0914_2"
 }
 ]
+},
+{
+"id": "w_kob_1",
+"name": "神戶麵包超人兒童博物館＆購物中心",
+"name_en": "",
+"name_ja": "神戸アンパンマンこどもミュージアム&モール",
+"type": "景點",
+"subcat": "親子室內",
+"closed": "",
+"note": "2F 博物館禁推車（放售票口旁），1F 商場可推車、免費入場；1 歲以上需日期指定網路票",
+"price": "",
+"address": "兵庫県神戸市中央区東川崎町1-6-2",
+"lat": 34.6785235,
+"lng": 135.1848484,
+"approx": false,
+"map": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E6%88%B8%E3%82%A2%E3%83%B3%E3%83%91%E3%83%B3%E3%83%9E%E3%83%B3%E3%81%93%E3%81%A9%E3%82%82%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0%26%E3%83%A2%E3%83%BC%E3%83%AB",
+"ig": [],
+"threads": [],
+"votes": 0,
+"voters": [],
+"src": [
+"web"
+],
+"sharedBy": [],
+"comments": [
+{
+"src": "web",
+"by": "網路整理",
+"text": "12/8 縮短至15:00；12/29–30 9:30–17:00；12/31 休館；聖誕秀至12/25"
+},
+{
+"src": "web",
+"by": "網路整理",
+"text": "博物館 10:00–17:00，最後入館 16:00 / 1 歲以上 2,000–2,500 日圓（依日期） / 網路票入館日 28 天前 10:00 開賣（asoview） / 2F 嬰兒室有換尿布床、調乳機、授乳區 / 1F 嬰兒站有微波爐加熱副食品 / JR 神戶站、地鐵 Harborland 站步行 8 分"
+}
+],
+"rating": null,
+"ratingCount": null,
+"fromList": false,
+"area": "神戶港/Harborland",
+"indoor": true,
+"lists": [
+"網路整理"
+],
+"access": {
+"stroller": "some",
+"nursing": true,
+"note": ""
+},
+"links": [
+{
+"name": "アンパンマン チケット・営業時間",
+"url": "https://www.kobe-anpanman.jp/guide/"
+},
+{
+"name": "アンパンマン 營業時間 JSON",
+"url": "https://www.kobe-anpanman.jp/json/info-time.json"
+},
+{
+"name": "アンパンマン 2026年度營業時間",
+"url": "https://www.kobe-anpanman.jp/news/article/rtntoqiv8fp3mbvx.html"
+},
+{
+"name": "アンパンマン ファミリーサポート",
+"url": "https://www.kobe-anpanman.jp/family/"
+}
+]
+},
+{
+"id": "w_kob_2",
+"name": "umie（Harborland 購物中心）",
+"name_en": "",
+"name_ja": "umie",
+"type": "購物",
+"subcat": "購物中心",
+"closed": "",
+"note": "免費借推車、多處嬰兒室、北館 4F 美食街有兒童廁所；午餐與換尿布據點",
+"price": "",
+"address": "",
+"lat": 34.680067,
+"lng": 135.183254,
+"approx": false,
+"map": "https://www.google.com/maps/search/?api=1&query=umie",
+"ig": [],
+"threads": [],
+"votes": 0,
+"voters": [],
+"src": [
+"web"
+],
+"sharedBy": [],
+"comments": [
+{
+"src": "web",
+"by": "網路整理",
+"text": "聖誕市集 12/18–25 每天；聖誕音樂會 12/19–20（11/13/15 點）"
+},
+{
+"src": "web",
+"by": "網路整理",
+"text": "北・南館 10:00–20:00（官網另頁寫 21:00） / 免費借推車：中央街 1F 服務台，1–48 個月 / 嬰兒室：北館4F、南館B1/2F/5F、Mosaic 2F / 授乳室 10:00–20:00；南館 B1 有 mamaro / 聖誕市集週六 14:00–21:00，高浜岸壁"
+}
+],
+"rating": null,
+"ratingCount": null,
+"fromList": false,
+"area": "神戶港/Harborland",
+"indoor": true,
+"lists": [
+"網路整理"
+],
+"access": {
+"stroller": "easy",
+"nursing": true,
+"note": ""
+},
+"links": [
+{
+"name": "umie 官網",
+"url": "https://umie.jp/"
+},
+{
+"name": "umie 營業時間",
+"url": "https://umie.jp/static-pages/opening-hours"
+},
+{
+"name": "umie Baby & Kids Guide",
+"url": "https://umie.jp/features/babykidsguide"
+},
+{
+"name": "umie Christmas 2026",
+"url": "http://umie.jp/lp/christmas2026/"
+}
+]
+},
+{
+"id": "w_kob_3",
+"name": "umie MOSAIC（含摩天輪）",
+"name_en": "",
+"name_ja": "umie MOSAIC",
+"type": "購物",
+"subcat": "海濱商場",
+"closed": "",
+"note": "看海與燈飾；2F 有嬰兒室；摩天輪票價未確認",
+"price": "",
+"address": "",
+"lat": 34.6799788,
+"lng": 135.1846182,
+"approx": false,
+"map": "https://www.google.com/maps/search/?api=1&query=umie%20MOSAIC",
+"ig": [],
+"threads": [],
+"votes": 0,
+"voters": [],
+"src": [
+"web"
+],
+"sharedBy": [],
+"comments": [
+{
+"src": "web",
+"by": "網路整理",
+"text": "KOBE UMIAKARI 燈飾 11/7–12/25，Mosaic 廣場 10:00–24:30"
+},
+{
+"src": "web",
+"by": "網路整理",
+"text": "商店 10:00–20:00，餐廳 11:00–22:00 / 摩天輪 10:00–22:00 / 花・海・光三個廣場有燈飾"
+}
+],
+"rating": null,
+"ratingCount": null,
+"fromList": false,
+"area": "神戶港/Harborland",
+"indoor": false,
+"lists": [
+"網路整理"
+],
+"access": {
+"stroller": "",
+"nursing": true,
+"note": ""
+},
+"links": [
+{
+"name": "umie 營業時間",
+"url": "https://umie.jp/static-pages/opening-hours"
+},
+{
+"name": "KOBE UMIAKARI",
+"url": "https://harborland.co.jp/special/kobe-umiakari"
+},
+{
+"name": "umie Baby & Kids Guide",
+"url": "https://umie.jp/features/babykidsguide"
+}
+]
+},
+{
+"id": "w_kob_4",
+"name": "神戶港塔",
+"name_en": "",
+"name_ja": "神戸ポートタワー",
+"type": "景點",
+"subcat": "展望台",
+"closed": "",
+"note": "展望層禁推車，1F 有推車放置處；頂樓甲板只有樓梯；未就學兒免費",
+"price": "",
+"address": "",
+"lat": 34.6826316,
+"lng": 135.1867244,
+"approx": false,
+"map": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E6%88%B8%E3%83%9D%E3%83%BC%E3%83%88%E3%82%BF%E3%83%AF%E3%83%BC",
+"ig": [],
+"threads": [],
+"votes": 0,
+"voters": [],
+"src": [
+"web"
+],
+"sharedBy": [],
+"comments": [
+{
+"src": "web",
+"by": "網路整理",
+"text": "官網未列 12 月特別活動"
+},
+{
+"src": "web",
+"by": "網路整理",
+"text": "9:00–23:00，閘口最後受理 22:30 / 大人展望層 1,000／含甲板 1,200 日圓 / 未就學兒免費；需時段票 / 原則年中無休（維修、包場除外）"
+}
+],
+"rating": null,
+"ratingCount": null,
+"fromList": false,
+"area": "神戶港/Harborland",
+"indoor": true,
+"lists": [
+"網路整理"
+],
+"access": {
+"stroller": "hard",
+"nursing": null,
+"note": ""
+},
+"links": [
+{
+"name": "神戸ポートタワー 官網",
+"url": "https://kobe-port-tower.com/"
+},
+{
+"name": "神戸ポートタワー チケット",
+"url": "https://www.kobe-port-tower.com/ticket/"
+}
+]
+},
+{
+"id": "w_kob_5",
+"name": "美利堅公園",
+"name_en": "",
+"name_ja": "メリケンパーク",
+"type": "景點",
+"subcat": "海濱公園",
+"closed": "",
+"note": "BE KOBE 紀念碑拍照點；2026 聖誕燈飾未確認",
+"price": "",
+"address": "",
+"lat": 34.6822937,
+"lng": 135.1886448,
+"approx": false,
+"map": "https://www.google.com/maps/search/?api=1&query=%E3%83%A1%E3%83%AA%E3%82%B1%E3%83%B3%E3%83%91%E3%83%BC%E3%82%AF",
+"ig": [],
+"threads": [],
+"votes": 0,
+"voters": [],
+"src": [
+"web"
+],
+"sharedBy": [],
+"comments": [
+{
+"src": "web",
+"by": "網路整理",
+"text": "BE KOBE 紀念碑 2017 年為開港 150 年設置"
+}
+],
+"rating": null,
+"ratingCount": null,
+"fromList": false,
+"area": "神戶港/Harborland",
+"indoor": false,
+"lists": [
+"網路整理"
+],
+"access": {
+"stroller": "",
+"nursing": null,
+"note": ""
+},
+"links": [
+{
+"name": "feel KOBE メリケン・ハーバー",
+"url": "https://www.feel-kobe.jp/area-guide/meriken-harbor/"
+}
+]
+},
+{
+"id": "w_kob_6",
+"name": "atoa 水族館（神戶港博物館）",
+"name_en": "",
+"name_ja": "átoa（神戸ポートミュージアム）",
+"type": "景點",
+"subcat": "水族館",
+"closed": "",
+"note": "禁大型推車，擁擠時建議抱；不可再入場；未滿 3 歲免費",
+"price": "",
+"address": "",
+"lat": 34.6832222,
+"lng": 135.1936194,
+"approx": false,
+"map": "https://www.google.com/maps/search/?api=1&query=%C3%A1toa%EF%BC%88%E7%A5%9E%E6%88%B8%E3%83%9D%E3%83%BC%E3%83%88%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0%EF%BC%89",
+"ig": [],
+"threads": [],
+"votes": 0,
+"voters": [],
+"src": [
+"web"
+],
+"sharedBy": [],
+"comments": [
+{
+"src": "web",
+"by": "網路整理",
+"text": "12 月無休館公告；維修休館 2027/1/12–14"
+},
+{
+"src": "web",
+"by": "網路整理",
+"text": "10:00–19:00，最後入場閉館前 30 分 / 大人 2,600、小學生 1,500 日圓 / 未滿 3 歲免費；3 歲以上幼兒 1 名隨大人免費 / 2F 嬰兒室一次一組，有熱水 / 禁帶外食，加蓋飲料可"
+}
+],
+"rating": null,
+"ratingCount": null,
+"fromList": false,
+"area": "神戶港/Harborland",
+"indoor": true,
+"lists": [
+"網路整理"
+],
+"access": {
+"stroller": "some",
+"nursing": true,
+"note": ""
+},
+"links": [
+{
+"name": "atoa 利用案内",
+"url": "https://atoa-kobe.jp/information/"
+},
+{
+"name": "atoa よくあるご質問",
+"url": "https://atoa-kobe.jp/qa/"
+}
+]
+},
+{
+"id": "w_kob_7",
+"name": "神戶須磨海世界",
+"name_en": "",
+"name_ja": "神戸須磨シーワールド",
+"type": "景點",
+"subcat": "水族館（虎鯨）",
+"closed": "",
+"note": "有虎鯨表演；推車租 300 日圓/日；離三宮較遠，與麵包超人館二選一（判斷）",
+"price": "",
+"address": "",
+"lat": 34.6441384,
+"lng": 135.1282411,
+"approx": false,
+"map": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E6%88%B8%E9%A0%88%E7%A3%A8%E3%82%B7%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89",
+"ig": [],
+"threads": [],
+"votes": 0,
+"voters": [],
+"src": [
+"web"
+],
+"sharedBy": [],
+"comments": [
+{
+"src": "web",
+"by": "網路整理",
+"text": "12/16、12/17 休館；12/19 10:00–18:30"
+},
+{
+"src": "web",
+"by": "網路整理",
+"text": "12 月大人 2,900 日圓（12/26–31 為 3,100） / 幼兒（4–6 歲）1,700；3 歲以下官網未寫 / 最後入館閉館前 1 小時 / JR 須磨海浜公園站步行約 5 分 / 每棟各一間授乳室"
+}
+],
+"rating": null,
+"ratingCount": null,
+"fromList": false,
+"area": "須磨",
+"indoor": false,
+"lists": [
+"網路整理"
+],
+"access": {
+"stroller": "",
+"nursing": true,
+"note": ""
+},
+"links": [
+{
+"name": "須磨シーワールド 入館料",
+"url": "https://www.kobesuma-seaworld.jp/guide/price_ticket/"
+},
+{
+"name": "須磨シーワールド 営業時間",
+"url": "https://www.kobesuma-seaworld.jp/guide/time/"
+},
+{
+"name": "須磨シーワールド 施設サービス",
+"url": "https://www.kobesuma-seaworld.jp/facilities/service/"
+},
+{
+"name": "須磨シーワールド アクセス",
+"url": "https://www.kobesuma-seaworld.jp/access/"
+}
+]
+},
+{
+"id": "w_kob_8",
+"name": "神戶市立王子動物園",
+"name_en": "",
+"name_ja": "神戸市立王子動物園",
+"type": "景點",
+"subcat": "動物園",
+"closed": "",
+"note": "官網 2026/11/30 連線失敗（503），時間、票價、熊貓現況皆未確認，以現場為準",
+"price": "",
+"address": "",
+"lat": 34.709351,
+"lng": 135.2152279,
+"approx": false,
+"map": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E6%88%B8%E5%B8%82%E7%AB%8B%E7%8E%8B%E5%AD%90%E5%8B%95%E7%89%A9%E5%9C%92",
+"ig": [],
+"threads": [],
+"votes": 0,
+"voters": [],
+"src": [
+"web"
+],
+"sharedBy": [],
+"comments": [],
+"rating": null,
+"ratingCount": null,
+"fromList": false,
+"area": "神戶",
+"indoor": false,
+"lists": [
+"網路整理"
+],
+"access": {
+"stroller": "",
+"nursing": null,
+"note": ""
+},
+"links": [
+{
+"name": "feel KOBE 王子動物園秋季活動",
+"url": "https://www.feel-kobe.jp/news/37946/"
+}
+]
+},
+{
+"id": "w_kob_9",
+"name": "南京町（神戶中華街）",
+"name_en": "",
+"name_ja": "南京町",
+"type": "餐廳",
+"subcat": "中華街小吃",
+"closed": "",
+"note": "整區無統一公休，營業時間依店家；擁擠程度未確認，以現場為準",
+"price": "",
+"address": "",
+"lat": 34.6882142,
+"lng": 135.1881104,
+"approx": false,
+"map": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E4%BA%AC%E7%94%BA",
+"ig": [],
+"threads": [],
+"votes": 0,
+"voters": [],
+"src": [
+"web"
+],
+"sharedBy": [],
+"comments": [
+{
+"src": "web",
+"by": "網路整理",
+"text": "南京町燈籠祭 11/28–12/25"
+},
+{
+"src": "web",
+"by": "網路整理",
+"text": "南京町整體無公休日，依店家而異 / 官網提醒注意強力拉客"
+}
+],
+"rating": null,
+"ratingCount": null,
+"fromList": false,
+"area": "神戶三宮/元町",
+"indoor": false,
+"lists": [
+"網路整理"
+],
+"access": {
+"stroller": "",
+"nursing": null,
+"note": ""
+},
+"links": [
+{
+"name": "南京町 官網",
+"url": "https://www.nankinmachi.or.jp/"
+}
+]
+},
+{
+"id": "w_kob_10",
+"name": "北野異人館街",
+"name_en": "",
+"name_ja": "北野異人館",
+"type": "景點",
+"subcat": "洋館街",
+"closed": "",
+"note": "官方描述從三宮往北爬坡（荷蘭坂等）；帶推車不建議（判斷）",
+"price": "",
+"address": "",
+"lat": 34.7007283,
+"lng": 135.1907906,
+"approx": false,
+"map": "https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E9%87%8E%E7%95%B0%E4%BA%BA%E9%A4%A8",
+"ig": [],
+"threads": [],
+"votes": 0,
+"voters": [],
+"src": [
+"web"
+],
+"sharedBy": [],
+"comments": [
+{
+"src": "web",
+"by": "網路整理",
+"text": "官方：從三宮往北爬坡可達北野"
+}
+],
+"rating": null,
+"ratingCount": null,
+"fromList": false,
+"area": "神戶",
+"indoor": false,
+"lists": [
+"網路整理"
+],
+"access": {
+"stroller": "hard",
+"nursing": null,
+"note": ""
+},
+"links": [
+{
+"name": "feel KOBE 北野・新神戸",
+"url": "https://www.feel-kobe.jp/area-guide/kitano-shinkobe/"
+}
+]
+},
+{
+"id": "w_kob_11",
+"name": "神戶布引香草園／纜車",
+"name_en": "",
+"name_ja": "神戸布引ハーブ園／ロープウェイ",
+"type": "景點",
+"subcat": "纜車＋花園",
+"closed": "",
+"note": "纜車可推車上車，但園區整體下坡有陡段、不借推車；冬季山上冷（判斷）",
+"price": "",
+"address": "",
+"lat": 34.70442750000001,
+"lng": 135.1938755,
+"approx": false,
+"map": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E6%88%B8%E5%B8%83%E5%BC%95%E3%83%8F%E3%83%BC%E3%83%96%E5%9C%92%EF%BC%8F%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4",
+"ig": [],
+"threads": [],
+"votes": 0,
+"voters": [],
+"src": [
+"web"
+],
+"sharedBy": [],
+"comments": [
+{
+"src": "web",
+"by": "網路整理",
+"text": "聖誕市集 11/7–12/28；12/11–28 每天夜間營業"
+},
+{
+"src": "web",
+"by": "網路整理",
+"text": "12/11–28 纜車上行 9:30–20:15，下行末班 21:00 / 花園 10:00–20:30，最後入園 20:00 / 纜車來回大人 2,500 日圓，未就學兒免費 / 纜車約 10 分鐘，月台無高低差 / 授乳室在山頂展望休息屋"
+}
+],
+"rating": null,
+"ratingCount": null,
+"fromList": false,
+"area": "神戶",
+"indoor": false,
+"lists": [
+"網路整理"
+],
+"access": {
+"stroller": "some",
+"nursing": true,
+"note": ""
+},
+"links": [
+{
+"name": "布引ハーブ園 クリスマス期間営業時間",
+"url": "https://www.kobeherb.com/topics/40537"
+},
+{
+"name": "布引ハーブ園 料金",
+"url": "https://www.kobeherb.com/infomation/hours_fare/"
+},
+{
+"name": "布引ハーブ園 FAQ",
+"url": "https://www.kobeherb.com/faq/"
+},
+{
+"name": "布引ハーブ園 ロープウェイ",
+"url": "https://www.kobeherb.com/view/ropeway/"
+}
+]
 }
 ]

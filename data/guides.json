@@ -2025,5 +2025,303 @@
       }
     ],
     "pin": true
+  },
+  {
+    "id": "kobe",
+    "cat": "景點",
+    "icon": "⚓",
+    "title": "神戶一日遊：帶 1 歲多小孩",
+    "summary": "主軸麵包超人博物館＋Harborland，室內多、推車好走，傍晚看海港燈飾",
+    "updated": "2026-11-30",
+    "sections": [
+      {
+        "h": "結論",
+        "items": [
+          "【判斷】神戶玩**麵包超人博物館＋Harborland**一區就好，不要跑北野、布引",
+          "【判斷】同一天塞海遊館加神戶太趕，1 歲多小孩撐不住，二選一",
+          "【判斷】最佳：京都段平日（12/14 或 12/15）去，週六人多又要搶票",
+          "12/19（六）去也可以：umie 聖誕市集與免費聖誕音樂會正好有",
+          "麵包超人館 **1 歲以上要買票**，日期指定網路票，提前 28 天開賣",
+          "神戶光之祭典 2027/1/29–2/7 舉辦，**不在這次行程內**"
+        ]
+      },
+      {
+        "h": "怎麼去（從大國町／京都）",
+        "items": [
+          "大國町→難波（地鐵 1 站，估計）→阪神難波線往**神戶三宮／元町**",
+          "阪神難波→神戶三宮車程約 40 分（估計），票價未確認，以現場為準",
+          "阪神英文表格大阪難波欄列 600 日圓（兒童 300），對應站別未確認",
+          "到麵包超人館：**JR 神戶站或地鐵 Harborland 站步行 8 分**",
+          "高速神戸站步行 13 分；阪神直通車是否到高速神戸未確認",
+          "JR 路線：大阪站新快速到三之宮／神戶站，時間票價未確認",
+          "京都出發：京都站搭 JR 新快速，官方稱三宮到京都 52 分",
+          "神戶三宮、大阪難波阪神站官網標示有電梯與嬰幼兒設施",
+          "週末可用「神戸の休日」券（500/400 日圓），適用區間未確認"
+        ]
+      },
+      {
+        "h": "麵包超人博物館",
+        "items": [
+          "博物館一般 **10:00–17:00**，最後入館 16:00；1F 商場免費入場",
+          "12/8 縮短至 15:00；12/31 休館；12/29–30 為 9:30–17:00",
+          "**1 歲以上（含大人）2,000–2,500 日圓**，依日期浮動",
+          "1 歲未満是否免費：官網票價頁未寫明，未確認",
+          "需買**日期指定網路票**（asoview），**入館日 28 天前 10:00 開賣**",
+          "12/19 票已於 11/21 開賣；週六是否售完未確認，請盡快查",
+          "**2F 博物館禁推車**，放售票口旁推車區，官方建議帶背巾",
+          "2F 有嬰兒室：換尿布床、調乳機、授乳區（限女性）",
+          "1F 嬰兒站：授乳室、換尿布、**加熱副食品微波爐**",
+          "各廁所內設兒童馬桶（博物館、商場皆有）",
+          "看舞台秀需「數位整理券」；聖誕秀 11/13–12/25",
+          "聖誕貼紙集點 11/1–12/25；平日 15 點後有優惠「3時から」票",
+          "11/4 官網公告 asoview 會員資料外洩，注意假冒聯絡"
+        ]
+      },
+      {
+        "h": "港區 Harborland・美利堅公園",
+        "items": [
+          "umie 10:00–20:00（官網另頁寫 21:00）；Mosaic 餐廳至 22:00",
+          "**umie 免費借推車**：中央街 1F 服務台，1–48 個月，需證件",
+          "umie 嬰兒室：北館 4F、南館 B1/2F/5F、Mosaic 2F",
+          "北館 4F 美食街內有**兒童廁所**，適合學如廁",
+          "Mosaic 摩天輪 10:00–22:00，票價未確認",
+          "神戶港塔展望層禁推車，1F 有推車放置處（自負風險）",
+          "港塔**未就學兒免費**，大人展望層 1,000／含甲板 1,200 日圓",
+          "港塔需時段票，網路或 1F 購買；頂樓甲板只能走樓梯",
+          "atoa 水族館 10:00–19:00，**未滿 3 歲免費**，大人 2,600 日圓",
+          "atoa 禁大型推車，擁擠時建議抱；不可再入場",
+          "美利堅公園有 BE KOBE 紀念碑，適合推車散步拍照（判斷）"
+        ]
+      },
+      {
+        "h": "其他親子景點",
+        "items": [
+          "**須磨海世界**（有虎鯨）12/19 營業 10:00–18:30，最後入館閉館前 1 小時",
+          "須磨海世界 **12/16（三）、12/17（四）休館**，京都段注意",
+          "須磨票價 12 月大人 2,900；最小分類幼兒 4–6 歲 1,700 日圓",
+          "【判斷】票價表未列 3 歲以下，應免費，但官網未明寫",
+          "須磨推車租借 300 日圓/日，每棟各一間授乳室",
+          "須磨海世界：JR 須磨海浜公園站步行約 5 分",
+          "虎鯨表演時段依日期，官網日曆查；可能因天候取消",
+          "**王子動物園**：官網連線失敗，時間、票價、熊貓現況未確認",
+          "布引香草園纜車可推車上車、月台無高低差，約 10 分鐘",
+          "纜車來回大人 2,500 日圓，**未就學兒免費**",
+          "12/11–12/28 每天延長：纜車上行至 20:15，下行末班 21:00"
+        ]
+      },
+      {
+        "h": "推車不友善的地方",
+        "items": [
+          "**北野異人館**：官方說從三宮往北爬坡，有荷蘭坂，推車辛苦",
+          "【判斷】北野帶 1 歲多小孩＋推車不建議，改背巾或跳過",
+          "**布引香草園**整區下坡、部分陡坡，不出借推車",
+          "【判斷】香草園冬天山上冷，晚上更冷，這趟不推薦",
+          "**南京町**：攤販外帶為主，假日擁擠程度未確認，以現場為準",
+          "【判斷】南京町推車可走但人多時難停，建議快速路過",
+          "麵包超人 2F、港塔展望層不能推車，要抱或背"
+        ]
+      },
+      {
+        "h": "12 月活動",
+        "items": [
+          "**KOBE UMIAKARI** Harborland 燈飾：11/7–12/25",
+          "Mosaic 廣場燈飾 10:00–24:30；umie 中央街 16:00–24:30",
+          "煉瓦倉庫燈飾 17:00–22:00；Harbor Center 有大聖誕樹",
+          "**umie 聖誕市集**（高浜岸壁）12/18–25 每天，週六 14:00–21:00",
+          "**umie 聖誕音樂會 12/19–20**，11、13、15 點，中央街 1F，免費",
+          "燈飾解謎集點 11/7–12/28（Harborland／Metro こうべ）",
+          "南京町燈籠祭 11/28–12/25",
+          "布引香草園神戶聖誕市集 11/7–12/28，有 25m 聖誕樹",
+          "神戶光之祭典（Luminarie）2027/1/29–2/7，**不在行程內**",
+          "美利堅公園 2026 聖誕燈飾：未確認，以現場為準"
+        ]
+      },
+      {
+        "h": "哺乳室／換尿布／午餐",
+        "items": [
+          "麵包超人館館內：麵包超人＆Peko's Kitchen、烏龍麵店、霜淇淋",
+          "館內餐廳菜單、兒童椅細節官網未列，未確認",
+          "1F 嬰兒站有微波爐可加熱自備副食品",
+          "umie 北館 4F 美食街＋嬰兒室＋兒童廁所，午餐首選（判斷）",
+          "umie 嬰兒室有熱水機與兒童飲料販賣機",
+          "umie 授乳室 10:00–20:00；南館 B1 有個人式 mamaro",
+          "atoa 不可帶外食（加蓋飲料可）；2F 嬰兒室一次一組",
+          "【判斷】神戶牛不適合小孩，大人想吃請另排晚餐或略過"
+        ]
+      },
+      {
+        "h": "建議行程（範例）",
+        "items": [
+          "【12/19 週六版】先在網路搶好**麵包超人 10:00 時段票**（判斷）",
+          "08:45 大國町出發→難波→阪神往神戶（估計 1 小時多）",
+          "10:00–12:30 麵包超人博物館＋1F 商場（估計）",
+          "12:30 umie 北館 4F 美食街午餐、換尿布",
+          "13:30 推車午睡，散步到美利堅公園／港塔下（判斷）",
+          "15:00 umie 聖誕音樂會，或逛 14:00 起的聖誕市集",
+          "16:30 Mosaic 看燈飾亮起，17:30 前回程（判斷）",
+          "約 19:00 回到大國町（估計）；海遊館改 12/20 上午（判斷）",
+          "海遊館 12/20 營業時間未確認，16:15 KIX 起飛需留足時間",
+          "【京都平日版】12/14 或 12/15 去，人少，市集與音樂會沒有（判斷）"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "神戸アンパンマンこどもミュージアム&モール 官網",
+        "url": "https://www.kobe-anpanman.jp/"
+      },
+      {
+        "name": "アンパンマン チケット・営業時間",
+        "url": "https://www.kobe-anpanman.jp/guide/"
+      },
+      {
+        "name": "アンパンマン 營業時間資料（官網 JSON）",
+        "url": "https://www.kobe-anpanman.jp/json/info-time.json"
+      },
+      {
+        "name": "アンパンマン 2026年度營業時間",
+        "url": "https://www.kobe-anpanman.jp/news/article/rtntoqiv8fp3mbvx.html"
+      },
+      {
+        "name": "アンパンマン 12/8 營業時間",
+        "url": "https://www.kobe-anpanman.jp/news/article/ufubpmb80qblxkmq.html"
+      },
+      {
+        "name": "アンパンマン ファミリーサポート",
+        "url": "https://www.kobe-anpanman.jp/family/"
+      },
+      {
+        "name": "アンパンマン アクセス",
+        "url": "https://www.kobe-anpanman.jp/access/"
+      },
+      {
+        "name": "アンパンマン アソビュー公告",
+        "url": "https://www.kobe-anpanman.jp/news/article/40dgb5x7k70uyplg.html"
+      },
+      {
+        "name": "アンパンマン 3時からチケット",
+        "url": "https://www.kobe-anpanman.jp/plan/detail/r6s771ovisce6abw.html"
+      },
+      {
+        "name": "神戸ルミナリエ 官網",
+        "url": "https://www.kobe-luminarie.jp/"
+      },
+      {
+        "name": "神戸ハーバーランド 官網",
+        "url": "https://harborland.co.jp/"
+      },
+      {
+        "name": "KOBE UMIAKARI",
+        "url": "https://harborland.co.jp/special/kobe-umiakari"
+      },
+      {
+        "name": "umie 官網",
+        "url": "https://umie.jp/"
+      },
+      {
+        "name": "umie 營業時間",
+        "url": "https://umie.jp/static-pages/opening-hours"
+      },
+      {
+        "name": "umie Baby & Kids Guide",
+        "url": "https://umie.jp/features/babykidsguide"
+      },
+      {
+        "name": "umie Christmas 2026",
+        "url": "http://umie.jp/lp/christmas2026/"
+      },
+      {
+        "name": "神戸ポートタワー 官網",
+        "url": "https://kobe-port-tower.com/"
+      },
+      {
+        "name": "神戸ポートタワー チケット",
+        "url": "https://www.kobe-port-tower.com/ticket/"
+      },
+      {
+        "name": "atoa 利用案内",
+        "url": "https://atoa-kobe.jp/information/"
+      },
+      {
+        "name": "atoa よくあるご質問",
+        "url": "https://atoa-kobe.jp/qa/"
+      },
+      {
+        "name": "神戸須磨シーワールド 官網",
+        "url": "https://www.kobesuma-seaworld.jp/"
+      },
+      {
+        "name": "須磨シーワールド 入館料",
+        "url": "https://www.kobesuma-seaworld.jp/guide/price_ticket/"
+      },
+      {
+        "name": "須磨シーワールド 営業時間",
+        "url": "https://www.kobesuma-seaworld.jp/guide/time/"
+      },
+      {
+        "name": "須磨シーワールド 施設サービス",
+        "url": "https://www.kobesuma-seaworld.jp/facilities/service/"
+      },
+      {
+        "name": "須磨シーワールド アクセス",
+        "url": "https://www.kobesuma-seaworld.jp/access/"
+      },
+      {
+        "name": "須磨シーワールド パフォーマンス",
+        "url": "https://www.kobesuma-seaworld.jp/guide/schedule/"
+      },
+      {
+        "name": "神戸布引ハーブ園 官網",
+        "url": "https://www.kobeherb.com/"
+      },
+      {
+        "name": "布引ハーブ園 クリスマス期間営業時間",
+        "url": "https://www.kobeherb.com/topics/40537"
+      },
+      {
+        "name": "布引ハーブ園 料金",
+        "url": "https://www.kobeherb.com/infomation/hours_fare/"
+      },
+      {
+        "name": "布引ハーブ園 FAQ",
+        "url": "https://www.kobeherb.com/faq/"
+      },
+      {
+        "name": "布引ハーブ園 ロープウェイ",
+        "url": "https://www.kobeherb.com/view/ropeway/"
+      },
+      {
+        "name": "南京町 官網",
+        "url": "https://www.nankinmachi.or.jp/"
+      },
+      {
+        "name": "feel KOBE アクセス",
+        "url": "https://www.feel-kobe.jp/access/"
+      },
+      {
+        "name": "feel KOBE 北野・新神戸",
+        "url": "https://www.feel-kobe.jp/area-guide/kitano-shinkobe/"
+      },
+      {
+        "name": "feel KOBE メリケン・ハーバー",
+        "url": "https://www.feel-kobe.jp/area-guide/meriken-harbor/"
+      },
+      {
+        "name": "阪神電車 神戸三宮駅",
+        "url": "https://www.hanshin.co.jp/station/sannomiya.html"
+      },
+      {
+        "name": "阪神電車 大阪難波駅",
+        "url": "https://www.hanshin.co.jp/station/osakanamba.html"
+      },
+      {
+        "name": "阪神電車 Fares (EN)",
+        "url": "https://www.hanshin.co.jp/global/en/timetable_gare/"
+      },
+      {
+        "name": "阪神電車 おトクなきっぷ",
+        "url": "https://www.hanshin.co.jp/ticket/otoku/"
+      }
+    ]
   }
 ]
