@@ -38,7 +38,7 @@ def fetch(l, d0, d1):
     return json.load(urllib.request.urlopen('https://api.open-meteo.com/v1/forecast?' + q, timeout=30))
 
 today = datetime.date.fromisoformat(os.environ['TODAY']) if os.environ.get('TODAY') else datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date()   # TODAY 可覆寫，測試用
-horizon = str(today + datetime.timedelta(days=15))
+horizon = str(today + datetime.timedelta(days=14))   # Open-Meteo 預報最多到今天＋14 天
 groups = {}
 for d in trip['dates']:
     l = loc_of(d); groups.setdefault(l['name'], (l, []))[1].append(d)

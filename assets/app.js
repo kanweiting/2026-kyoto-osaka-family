@@ -528,20 +528,22 @@ const wxOf = d => WX.data[d];
 async function loadWeather() {
   if (WX.busy || (WX.data._at && Date.now() - WX.data._at < 3 * 3600e3 && WX.data._v === today())) return;
   WX.busy = true;
-  const td = today(), horizon = addDays(td, 15), out = { _at: Date.now(), _v: td }, groups = {};
+  const td = today(), horizon = addDays(td, 14), out = { _at: Date.now(), _v: td }, groups = {};   // Open-Meteo 預報最多到今天＋14 天
   trip.dates.forEach(d => { const l = wxLoc(d); (groups[l.name] ||= { l, ds: [] }).ds.push(d); });
   const q = (l, extra) => `latitude=${l.lat}&longitude=${l.lng}&timezone=Asia%2FTokyo&${extra}`;
   try {
     for (const { l, ds } of Object.values(groups)) {
       const fc = ds.filter(d => d <= horizon && d >= addDays(td, -60)), ly = ds.filter(d => !fc.includes(d));
-      if (fc.length) {
+      if (fc.length) try {
         const r = await fetch(`https://api.open-meteo.com/v1/forecast?${q(l, `start_date=${fc[0]}&end_date=${fc[fc.length - 1]}`)}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum&hourly=precipitation_probability`).then(r => r.json());
         (r.daily?.time || []).forEach((d, i) => { if (!fc.includes(d)) return;
           const hrs = (r.hourly?.time || []).map((t, k) => [t, r.hourly.precipitation_probability[k]]).filter(([t, v]) => t.startsWith(d) && +t.slice(11, 13) >= 8 && +t.slice(11, 13) <= 20 && v >= 50).map(([t]) => +t.slice(11, 13));
           out[d] = { src: 'fc', loc: l.name, code: r.daily.weather_code[i], tmax: r.daily.temperature_2m_max[i], tmin: r.daily.temperature_2m_min[i],
             pop: r.daily.precipitation_probability_max[i], rain: r.daily.precipitation_sum[i], rainHrs: hrs.length ? [hrs[0], hrs[hrs.length - 1] + 1] : null };
         });
-      }
+        if (!r.daily) ly.push(...fc);          // 預報被拒（例如超出範圍）→ 改用去年同期
+      } catch (e) { ly.push(...fc); }
+      ly.sort();
       if (ly.length) {
         const s0 = addDays(ly[0], -365), s1 = addDays(ly[ly.length - 1], -365);
         const r = await fetch(`https://archive-api.open-meteo.com/v1/archive?${q(l, `start_date=${s0}&end_date=${s1}`)}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum`).then(r => r.json());
@@ -570,7 +572,7 @@ function wxHtml(d) {
     if (near.length) rainy = `<div class="wx-alt"><span>☂️ 雨天備案</span>${near.map(p => `<button class="chip" data-open="${p.id}">${h(p.name)}</button>`).join('')}</div>`;
   }
   return `<div class="wx"><div class="wx-main"><span class="wx-ic">${ic}</span><div><b>${h(w.loc)} ${tx} ${r(w.tmin)}–${r(w.tmax)}°C</b>
-      <div class="muted small">${w.src === 'fc' ? `降雨機率 ${w.pop ?? '–'}% · 雨量 ${w.rain ?? 0} mm · 預報` : `去年同一天的實際天氣（僅供參考）· 雨量 ${w.rain ?? 0} mm<br>正式預報約 ${md(addDays(d, -15))} 起提供`}</div></div></div>
+      <div class="muted small">${w.src === 'fc' ? `降雨機率 ${w.pop ?? '–'}% · 雨量 ${w.rain ?? 0} mm · 預報` : `去年同一天的實際天氣（僅供參考）· 雨量 ${w.rain ?? 0} mm<br>正式預報約 ${md(addDays(d, -14))} 起提供`}</div></div></div>
     ${tips.map(t => `<div class="wx-tip">${t}</div>`).join('')}${rainy}</div>`;
 }
 function renderDaySummary() {
