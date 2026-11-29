@@ -49,29 +49,42 @@ idx = {norm(p['name']): p for p in base}
 for p in base:
     for k in [p.get('name_en'), p.get('name_ja')]:
         if norm(k): idx.setdefault(norm(k), p)
-new = upd = 0; dup = []; nogeo = []
+new = upd = 0; dup = []; nogeo = []; used = {p['id'] for p in base}
 for f in sys.argv[1:]:
     R = json.load(open(f, encoding='utf-8')); tag = os.path.splitext(os.path.basename(f))[0]
     if isinstance(R, list): R = {'places': R}   # 也接受只有地點陣列的檔案
     for q in R.get('places', []):
         if not q.get('sources'): continue                      # 沒來源的不收
         hit = idx.get(norm(q['name'])) or idx.get(norm(q.get('name_ja')))
-        if hit: dup.append(q['name']); continue
+        if hit:                                             # 已在清單：只補來源連結、評論句、清單標籤
+            dup.append(q['name'])
+            for x in q['sources'][:4]:
+                if x not in hit.setdefault('links', []) and len(hit['links']) < 8: hit['links'].append(x)
+            for t in (q.get('facts') or [])[:2]:
+                if all(c.get('text') != t for c in hit.setdefault('comments', [])) and len(hit['comments']) < 6:
+                    hit['comments'].append(dict(src='ig' if 'IG' in ''.join(q.get('lists') or []) else 'web', by=(q.get('lists') or ['網路整理'])[0], text=t))
+            for l in q.get('lists') or []:
+                if l not in hit.setdefault('lists', []): hit['lists'].append(l)
+            continue
         lat, lng = q.get('lat'), q.get('lng')
         if lat is None:
-            g = geocode(q.get('address')) or geocode(q.get('name_ja')) or geocode(q['name'])
+            hint = q.get('geo_hint') or ''
+            g = geocode(q.get('address')) or geocode(((q.get('name_ja') or '') + ' ' + hint).strip() if q.get('name_ja') else '') or geocode((q['name'] + ' ' + hint).strip())
             lat, lng = (g or [None, None])
         if lat is None: nogeo.append(q['name']); continue      # 查不到座標就不收，免得點放錯城市
         is_approx = False
         new += 1
         facts = [x for x in (q.get('facts') or []) if x]
+        by = (q.get('lists') or ['網路整理'])[0]; sc = 'ig' if 'IG' in by else 'threads' if 'Threads' in by else 'web'
         com = ([dict(src='web', by='網路整理', text=q['december'])] if q.get('december') else []) + \
-              ([dict(src='web', by='網路整理', text=' / '.join(facts)[:200])] if facts else [])
-        p = dict(id=f"w_{tag[:3]}_{new}", name=q['name'], name_en='', name_ja=q.get('name_ja') or '', type=q.get('type') or '其他', subcat=q.get('subcat') or '',
+              ([dict(src=sc, by=by, text=t) for t in facts[:3]] if q.get('lists') else
+               ([dict(src='web', by='網路整理', text=' / '.join(facts)[:200])] if facts else []))   # IG／Threads：每句原文各一則評論
+        pid = next(f"w_{tag[-6:]}_{k}" for k in range(new, new + 100000) if f"w_{tag[-6:]}_{k}" not in used); used.add(pid)   # 編號不能跟既有的撞
+        p = dict(id=pid, name=q['name'], name_en='', name_ja=q.get('name_ja') or '', type=q.get('type') or '其他', subcat=q.get('subcat') or '',
                  closed=q.get('closed') or '', note=q.get('note') or '', price='', address=q.get('address') or '', lat=lat, lng=lng, approx=is_approx,
                  map=f"https://www.google.com/maps/search/?api=1&query={urllib.parse.quote(q.get('name_ja') or q['name'])}",
                  ig=[], threads=[], votes=0, voters=[], src=['web'], sharedBy=[], comments=com, rating=None, ratingCount=None, fromList=False,
-                 area=area_of(lat, lng), indoor=bool(q.get('indoor')), lists=['網路整理'],
+                 area=area_of(lat, lng), indoor=bool(q.get('indoor')), lists=q.get('lists') or ['網路整理'],
                  access=dict(stroller=q.get('stroller') or '', nursing=q.get('nursing'), note=''), links=q['sources'][:4])
         base.append(p); idx[norm(p['name'])] = p
     for u in R.get('updates', []):
