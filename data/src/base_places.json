@@ -30550,7 +30550,7 @@
 "type": "購物",
 "subcat": "戶外服飾",
 "closed": "",
-"note": "L.L.Bean撤出日本，12/4起清倉，此店12/31最後營業",
+"note": "撤出日本、12/4 起閉店特賣；ルクア イーレ店最後營業日 2026/12/31",
 "price": "",
 "address": "",
 "lat": 34.7027213,
@@ -30566,6 +30566,11 @@
 ],
 "sharedBy": [],
 "comments": [
+{
+"src": "web",
+"by": "L.L.Bean 官網",
+"text": "閉店特賣 12/4 起；人多時會限制入場；不接受預留、調貨與電話查庫存"
+},
 {
 "src": "threads",
 "by": "Threads 按讚",
@@ -30586,6 +30591,14 @@
 "note": ""
 },
 "links": [
+{
+"name": "L.L.Bean 官網：閉店スケジュール",
+"url": "https://www.llbean.co.jp/news/info-20261128-1.html"
+},
+{
+"name": "L.L.Bean 官網：日本支社閉鎖のお知らせ",
+"url": "https://www.llbean.co.jp/news/info-20261128.html"
+},
 {
 "name": "Threads 按讚：@sukii.yy",
 "url": "https://www.threads.com/@sukii.yy/post/DgTwMdmkugu"
@@ -30803,7 +30816,7 @@
 "type": "購物",
 "subcat": "戶外服飾",
 "closed": "",
-"note": "L.L.Bean撤出日本清倉，此店1/24最後營業",
+"note": "撤出日本、12/4 起閉店特賣；umie 店最後營業日 2027/1/24",
 "price": "",
 "address": "",
 "lat": 34.680067,
@@ -30819,6 +30832,11 @@
 ],
 "sharedBy": [],
 "comments": [
+{
+"src": "web",
+"by": "L.L.Bean 官網",
+"text": "閉店特賣 12/4 起；人多時會限制入場；不接受預留、調貨與電話查庫存"
+},
 {
 "src": "threads",
 "by": "Threads 按讚",
@@ -30839,6 +30857,14 @@
 "note": ""
 },
 "links": [
+{
+"name": "L.L.Bean 官網：閉店スケジュール",
+"url": "https://www.llbean.co.jp/news/info-20261128-1.html"
+},
+{
+"name": "L.L.Bean 官網：日本支社閉鎖のお知らせ",
+"url": "https://www.llbean.co.jp/news/info-20261128.html"
+},
 {
 "name": "Threads 按讚：@sukii.yy",
 "url": "https://www.threads.com/@sukii.yy/post/DgTwMdmkugu"
