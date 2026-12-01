@@ -47,7 +47,7 @@ def geocode(q):
 
 idx = {norm(p['name']): p for p in base}
 for p in base:
-    for k in [p.get('name_en'), p.get('name_ja')]:
+    for k in [p.get('name_en'), p.get('name_ja')] + (p.get('aliases') or []):
         if norm(k): idx.setdefault(norm(k), p)
 new = upd = 0; dup = []; nogeo = []; used = {p['id'] for p in base}
 for f in sys.argv[1:]:
