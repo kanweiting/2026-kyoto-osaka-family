@@ -8,9 +8,9 @@
   --ink: #15171a;
   --ink-2: #5b5f66;
   --ink-3: #8b9097;
-  --brand: #0b7f78;
-  --brand-2: #2a78d6;
-  --brand-soft: #e3f4f2;
+  --brand: #b3262d;          /* 聖誕紅 */
+  --brand-2: #1e6b45;        /* 冬青綠 */
+  --brand-soft: #fbeaea;
   --on-brand: #ffffff;
   --warn-bg: #fff4dc; --warn-ink: #7a5200;
   --pos: #0a7d0a; --neg: #c43030;
@@ -32,7 +32,7 @@
     color-scheme: dark;
     --bg: #0f1012; --card: #1a1b1e; --card-2: #222327; --line: #2c2e33;
     --ink: #f4f5f6; --ink-2: #b7bac0; --ink-3: #868a91;
-    --brand: #18a89f; --brand-2: #3987e5; --brand-soft: #12302e; --on-brand: #04201e;
+    --brand: #e5646a; --brand-2: #4fae7f; --brand-soft: #3a1618; --on-brand: #2a0507;
     --warn-bg: #3a2e10; --warn-ink: #ffd27a; --pos: #4cc94c; --neg: #ff7b7b;
     --shadow: 0 1px 2px rgba(0,0,0,.4); --shadow-lg: 0 -8px 30px rgba(0,0,0,.6);
     --t1: #3987e5; --t2: #d95926; --t3: #199e70; --t4: #c98500; --t5: #d55181; --t6: #008300;
@@ -82,9 +82,10 @@ main { padding-top: calc(var(--appbar) + var(--safe-t)); padding-bottom: calc(va
 
 /* ===== Hero ===== */
 .hero { margin: 12px 16px 0; border-radius: 22px; padding: 20px 18px 16px; color: #fff; position: relative; overflow: hidden;
-  background: radial-gradient(120% 140% at 100% 0%, #2a78d6 0%, transparent 55%), linear-gradient(135deg, #0b7f78 0%, #0f5f8f 100%); box-shadow: var(--shadow); }
+  background: radial-gradient(110% 130% at 100% 0%, rgba(214,58,58,.85) 0%, transparent 55%), linear-gradient(135deg, #9e1b25 0%, #6d1420 45%, #1e5b3a 100%); box-shadow: var(--shadow); }
+.hero::before { content: '🍁　❄　　🍁\A　❄　🍁　　❄'; white-space: pre; position: absolute; left: 50%; top: 10px; font-size: 13px; line-height: 2.2; opacity: .28; pointer-events: none; letter-spacing: 6px; }
 .hero h1, .hero .dates, .hero .eyebrow { padding-right: 72px; }
-.hero::after { content: attr(data-emoji); position: absolute; right: 18px; bottom: 4px; font-size: 64px; opacity: .22; transform: rotate(8deg); }
+.hero::after { content: attr(data-emoji); position: absolute; right: 16px; bottom: 58px; font-size: 54px; opacity: .9; filter: drop-shadow(0 4px 10px rgba(0,0,0,.25)); transform: rotate(-4deg); }
 .hero .eyebrow { font-size: 12px; opacity: .85; letter-spacing: 1px; text-transform: uppercase; }
 .hero h1 { margin: 2px 0 2px; font-size: 24px; line-height: 1.25; }
 .hero .dates { font-size: 14px; opacity: .92; }

@@ -45543,5 +45543,60 @@
 "url": "https://osaka.legolanddiscoverycenter.jp/"
 }
 ]
+},
+{
+"id": "w_rikuro_1",
+"name": "りくろーおじさんの店 なんば本店",
+"name_en": "",
+"name_ja": "りくろーおじさんの店 なんば本店",
+"type": "咖啡/甜點",
+"subcat": "現烤起司蛋糕",
+"closed": "",
+"note": "大阪名物現烤起司蛋糕，適合最後一天買回台灣",
+"price": "",
+"address": "",
+"lat": 34.666127,
+"lng": 135.501566,
+"approx": false,
+"map": "https://www.google.com/maps/search/?api=1&query=%E3%82%8A%E3%81%8F%E3%82%8D%E3%83%BC%E3%81%8A%E3%81%98%E3%81%95%E3%82%93%E3%81%AE%E5%BA%97%20%E3%81%AA%E3%82%93%E3%81%B0%E6%9C%AC%E5%BA%97",
+"ig": [],
+"threads": [],
+"votes": 0,
+"voters": [],
+"src": [
+"web"
+],
+"sharedBy": [],
+"comments": [
+{
+"src": "web",
+"by": "網路整理",
+"text": "9:00–20:00，不接受預約"
+},
+{
+"src": "web",
+"by": "行程",
+"text": "なんば本店 9:00–20:00，不接受預約（官網）"
+}
+],
+"rating": null,
+"ratingCount": null,
+"fromList": false,
+"area": "難波/心齋橋",
+"indoor": true,
+"lists": [
+"行程"
+],
+"access": {
+"stroller": "",
+"nursing": null,
+"note": ""
+},
+"links": [
+{
+"name": "りくろーおじさんの店 官網",
+"url": "https://www.rikuro.co.jp/"
+}
+]
 }
 ]

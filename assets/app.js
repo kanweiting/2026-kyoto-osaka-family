@@ -674,7 +674,9 @@ const pinIcon = (p, sel) => { const t = typeOf(p); return L.divIcon({ className:
   html: `<div class="pin ${p.approx ? 'approx' : ''} ${sel ? 'sel' : ''}" style="--c:${css(t.v)}"><span>${t.icon}</span>${isFav(p.id) ? '<b class="pin-star">★</b>' : ''}</div>` }); };
 function initMap() {
   map = L.map('map', { zoomControl: false, attributionControl: true }).setView(CITY().center, 13);
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '&copy; OpenStreetMap', maxZoom: 19 }).addTo(map);
+  // 底圖：OpenStreetMap Foundation Japan 的「MapTiler Basic 日本語」（免金鑰、需標示出處；手機用 @2x 高解析度）
+  L.tileLayer(`https://tile.openstreetmap.jp/styles/maptiler-basic-ja/{z}/{x}/{y}${L.Browser.retina ? '@2x' : ''}.png`, { maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · <a href="https://openstreetmap.jp/" target="_blank" rel="noopener">OSMFJ</a>' }).addTo(map);
   const labels = L.layerGroup(areas.map(a => L.marker([a.lat, a.lng], { interactive: false, icon: L.divIcon({ className: '', html: `<div class="area-label">${h(a.name)}</div>`, iconSize: [0, 0] }) })));
   const syncLabels = () => map.getZoom() >= 12 && map.getZoom() <= 15 ? labels.addTo(map) : labels.remove();
   map.on('zoomend', syncLabels); syncLabels();
@@ -695,7 +697,8 @@ function initMap() {
 }
 function visiblePlaces() {
   const hide = new Set(Pref.get('hideTypes', [])), mine = favsOf(S.me), favLayer = Pref.get('favLayer', false);
-  return places.filter(p => p.lat && (!hide.has(p.type) || (favLayer && mine.has(p.id))));
+  const baby = Pref.get('babyLayer', false);   // 🍼 只看有哺乳室的地點
+  return places.filter(p => p.lat && (!baby || accessOf(p).nursing === true) && (!hide.has(p.type) || (favLayer && mine.has(p.id))));
 }
 function renderMap() {
   if (!map) initMap();
@@ -703,7 +706,9 @@ function renderMap() {
   const hide = new Set(Pref.get('hideTypes', []));
   const cnt = t => places.filter(p => p.type === t && p.lat).length;
   const fl = Pref.get('favLayer', false), types = TYPES.filter(t => cnt(t.name));
+  const bl = Pref.get('babyLayer', false), nBaby = places.filter(p => p.lat && accessOf(p).nursing === true).length;
   $('#mapChips').innerHTML = `<button class="chip ${fl ? 'on' : 'hidden-type'}" data-favlayer aria-pressed="${fl}">★ 收藏<span class="n">${S.me ? favsOf(S.me).size : 0}</span></button>`
+    + `<button class="chip ${bl ? 'on' : 'hidden-type'}" data-babylayer aria-pressed="${bl}">🍼 哺乳室<span class="n">${nBaby}</span></button>`
     + (hide.size < types.length ? '<button class="chip" data-hideall>✕ 全部關閉</button>' : '<button class="chip" data-showall>↺ 全部顯示</button>')
     + types.map(t => `<button class="chip ${hide.has(t.name) ? 'hidden-type' : 'on'}" data-hide="${t.name}" aria-pressed="${!hide.has(t.name)}"><i class="sw" style="background:var(${t.v})"></i>${t.icon} ${t.name}<span class="n">${cnt(t.name)}</span></button>`).join('');
   cluster.clearLayers(); routeLayer.clearLayers(); markers = {};
@@ -1178,12 +1183,13 @@ function bind() {
     if (w) { S.mwho = w.dataset.mwho; renderMoney(); } if (q) { S.mpay = q.dataset.mpay; renderMoney(); } });
   $('#moneySeg').onclick = e => { const b = e.target.closest('[data-mview]'); if (b) { S.mview = b.dataset.mview; renderMoney(); } };
   document.addEventListener('click', async e => {
-    const t = e.target.closest('[data-fav],[data-day],[data-hide],[data-showall],[data-hideall],[data-favlayer],[data-type],[data-route],[data-clear-route],[data-exp],[data-sysrm],[data-sumedit],[data-pedit-tl],[data-gsearch],[data-open],[data-area]');
+    const t = e.target.closest('[data-fav],[data-day],[data-hide],[data-showall],[data-hideall],[data-favlayer],[data-babylayer],[data-type],[data-route],[data-clear-route],[data-exp],[data-sysrm],[data-sumedit],[data-pedit-tl],[data-gsearch],[data-open],[data-area]');
     if (!t || t.closest('#sheet')) return;
     if (t.dataset.fav) { e.stopPropagation(); return toggleFav(t.dataset.fav); }
     if (t.dataset.day) { S.day = t.dataset.day; return renderPlan(); }
     if ('showall' in t.dataset) { Pref.set('hideTypes', []); return renderMap(); }
     if (t.dataset.hide) { S.fitNext = true; const s = new Set(Pref.get('hideTypes', [])); s.has(t.dataset.hide) ? s.delete(t.dataset.hide) : s.add(t.dataset.hide); Pref.set('hideTypes', [...s]); return renderMap(); }
+    if ('babylayer' in t.dataset) { Pref.set('babyLayer', !Pref.get('babyLayer', false)); S.fitNext = true; return renderMap(); }
     if ('favlayer' in t.dataset) { if (!S.me) return pickMe(); Pref.set('favLayer', !Pref.get('favLayer', false)); S.fitNext = true; return renderMap(); }
     if ('hideall' in t.dataset) { Pref.set('hideTypes', TYPES.map(x => x.name)); return renderMap(); }
     if ('type' in t.dataset && t.classList.contains('chip')) { S.type = t.dataset.type; return renderList(); }

@@ -3307,5 +3307,36 @@
         "url": "data/places.json"
       }
     ]
+  },
+  {
+    "id": "tools",
+    "cat": "交通",
+    "icon": "📱",
+    "title": "旅途中好用的官方網站",
+    "summary": "人潮、行李寄放、交通即時資訊，帶小孩出門前先查",
+    "updated": "2026-12-02",
+    "sections": [
+      {
+        "h": "京都",
+        "items": [
+          "**Kyoto Smart Navi**（京都市官方數位地圖）：景點人潮、行李寄放、停車、車站、即時影像",
+          "出門前先看清水寺、嵐山的人潮，人多就改時間或換順序",
+          "行李寄放（ecbo cloak 等）地點都標在地圖上，12/18 搬去大阪那天用得到"
+        ]
+      },
+      {
+        "h": "使用方式",
+        "items": [
+          "用手機瀏覽器打開，語言選繁體中文；不用下載 App",
+          "我們的網站管行程和口袋名單，Kyoto Smart Navi 看即時人潮，兩個一起用"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Kyoto Smart Navi（京都觀光デジタルマップ）",
+        "url": "https://platinumaps.jp/d/kyoto-smart-navi?culture=zh-tw"
+      }
+    ]
   }
 ]
