@@ -1182,6 +1182,20 @@ function bind() {
   $('#moneyBody').addEventListener('click', e => { const w = e.target.closest('[data-mwho]'), q = e.target.closest('[data-mpay]');
     if (w) { S.mwho = w.dataset.mwho; renderMoney(); } if (q) { S.mpay = q.dataset.mpay; renderMoney(); } });
   $('#moneySeg').onclick = e => { const b = e.target.closest('[data-mview]'); if (b) { S.mview = b.dataset.mview; renderMoney(); } };
+  // 行程頁左右滑動換天：橫向位移夠大、明顯比縱向大才算；橫向捲動區、拖拉把手、輸入框不觸發
+  { const pl = $('#tab-plan'); let x0 = null, y0 = 0, t0 = 0;
+    pl.addEventListener('touchstart', e => { x0 = null;
+      if (e.touches.length !== 1 || e.target.closest('.hscroll,.daytabs,.tl-grip,.sortable-chosen,input,textarea,select,.leaflet-container')) return;
+      x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; t0 = Date.now(); }, { passive: true });
+    pl.addEventListener('touchend', e => { if (x0 == null || document.querySelector('.sortable-drag,.sortable-ghost')) return;
+      const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; x0 = null;
+      if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.8 || Date.now() - t0 > 800) return;
+      const i = trip.dates.indexOf(S.day) + (dx < 0 ? 1 : -1);
+      if (i < 0 || i >= trip.dates.length) return;
+      S.day = trip.dates[i]; renderPlan();
+      $('#dayTabs .daytab.on')?.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+      const w = pl.querySelector('.wrap'); w.classList.remove('swipe-l', 'swipe-r'); void w.offsetWidth; w.classList.add(dx < 0 ? 'swipe-l' : 'swipe-r'); }, { passive: true });
+  }
   document.addEventListener('click', async e => {
     const t = e.target.closest('[data-fav],[data-day],[data-hide],[data-showall],[data-hideall],[data-favlayer],[data-babylayer],[data-type],[data-route],[data-clear-route],[data-exp],[data-sysrm],[data-sumedit],[data-pedit-tl],[data-gsearch],[data-open],[data-area]');
     if (!t || t.closest('#sheet')) return;

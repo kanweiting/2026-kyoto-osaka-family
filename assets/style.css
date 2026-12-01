@@ -458,3 +458,8 @@ hr.soft { border: 0; border-top: 1px solid var(--line); margin: 10px 0; }
 .payer-split span { display: flex; flex-direction: column; min-width: 0; font-size: 13px; }
 .payer-split small { opacity: .75; font-size: 11.5px; line-height: 1.4; }
 .mfilter { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; } .mfilter .sep { width: 100%; height: 0; }
+
+/* 行程頁左右滑動換天的進場動畫 */
+@keyframes swipeL { from { transform: translateX(36px); opacity: .3; } to { transform: none; opacity: 1; } }
+@keyframes swipeR { from { transform: translateX(-36px); opacity: .3; } to { transform: none; opacity: 1; } }
+.wrap.swipe-l { animation: swipeL .22s ease-out; } .wrap.swipe-r { animation: swipeR .22s ease-out; }
