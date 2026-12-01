@@ -45434,5 +45434,49 @@
 "url": "https://www.instagram.com/reel/DXZL2Fhk-q6/"
 }
 ]
+},
+{
+"id": "w_kazaki_1",
+"name": "岡崎神社",
+"name_en": "",
+"name_ja": "東天王 岡崎神社",
+"type": "景點",
+"subcat": "神社（兔子、求子安產）",
+"closed": "",
+"note": "兔子神社，以求子、安產聞名；離平安神宮、岡崎公園很近",
+"price": "",
+"address": "京都府京都市左京区岡崎東天王町51",
+"lat": 35.0173671,
+"lng": 135.7887934,
+"approx": false,
+"map": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E5%A4%A9%E7%8E%8B%20%E5%B2%A1%E5%B4%8E%E7%A5%9E%E7%A4%BE",
+"ig": [],
+"threads": [],
+"votes": 0,
+"voters": [],
+"src": [
+"web"
+],
+"sharedBy": [],
+"comments": [],
+"rating": null,
+"ratingCount": null,
+"fromList": false,
+"area": "岡崎/平安神宮",
+"indoor": false,
+"lists": [
+"行程"
+],
+"access": {
+"stroller": "",
+"nursing": null,
+"note": ""
+},
+"links": [
+{
+"name": "岡崎神社 官網",
+"url": "https://okazakijinja.jp/"
+}
+]
 }
 ]
