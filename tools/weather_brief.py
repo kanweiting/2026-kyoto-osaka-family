@@ -87,6 +87,7 @@ else:
     lines.append('- ☀️ 目前預報沒有明顯的雨天')
 if cold: lines.append('- 🥶 **低溫**：' + '、'.join(f"D{n}" for n in cold) + ' 最低 3°C 以下，推車防風罩、手套、帽子、暖暖包')
 lines += ['- 預報每天都會變，出發後以網站上的天氣卡為準（每 3 小時自動更新）']
+lines += ['', '📚 **攻略刷新提醒**：跟 Claude Code 說「繼續京阪行，刷新攻略」，出發前把營業時間、票價、活動、L.L.Bean 閉店特賣等資訊再查一次']
 if SITE: lines += ['', f"👉 打開網站：{SITE}"]
 body = '\n'.join(lines)
 
