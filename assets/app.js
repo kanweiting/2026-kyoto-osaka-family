@@ -584,6 +584,7 @@ function renderDaySummary() {
   const times = items.map(i => i.time).filter(Boolean).sort();
   const closed = stops.filter(p => closedDays(p).includes(d)).map(p => p.name);
   const rec = Store.of('summary').find(r => r.date === d);
+  const old = $('#dtNew'), draft = old?.dataset.d === d ? old.value : '', focused = old && document.activeElement === old;   // 背景重畫（天氣、同步）不要清掉打到一半的字
   $('#daySummary').innerHTML = `<div class="sum-card">${wxHtml(d)}
     <div class="sum-auto">
       ${areas.length ? `<span>📍 ${areas.map(h).join(' → ')}</span>` : '<span>📍 還沒排地點</span>'}
@@ -596,7 +597,29 @@ function renderDaySummary() {
         <div class="sum-text">${h(rec.text)}</div>`
       : `<div class="sum-by">${rec?.owner ? av(rec.owner) : '<span class="av ghost">?</span>'}<b>${rec?.owner ? h(memberName(rec.owner)) + ' 負責今天' : '今日重點'}</b></div>
         <div class="muted">還沒有人寫，點這裡${rec?.owner ? '' : '指定負責人、'}寫給大家看 ✍️</div>`}
-    </button></div>`;
+    </button>${dayTodoHtml(d)}</div>`;
+  const ni = $('#dtNew'); ni.dataset.d = d; if (draft) ni.value = draft; if (focused) ni.focus();
+  bindDayTodo(d);
+}
+/* 每天的待辦（同步，兩人都看得到；跟「準備」分頁的個人清單不同） */
+function dayTodoHtml(d) {
+  const L = Store.of('dayTodo').filter(r => r.date === d).sort((a, b) => (a.done - b.done) || a.createdAt.localeCompare(b.createdAt));
+  const left = L.filter(r => !r.done).length;
+  return `<div class="day-todo"><div class="dt-h"><b>✅ 今日待辦</b><span class="muted small">${L.length ? `還剩 ${left} 件` : '兩人都看得到'}</span></div>
+    ${L.map(r => `<div class="todo-row ${r.done ? 'done' : ''}"><label><input type="checkbox" data-dtdone="${h(r.id)}" ${r.done ? 'checked' : ''}><span>${h(r.text)}</span></label>
+      <span class="muted small">${r.done && r.doneBy ? '✓ ' + h(memberName(r.doneBy)) : h(memberName(r.createdBy))}</span><button class="todo-del" data-dtdel="${h(r.id)}" aria-label="刪除">✕</button></div>`).join('')}
+    <div class="todo-add"><input class="input" id="dtNew" maxlength="80" placeholder="例：買 HARUKA 票、帶推車雨罩、11:00 前退房"><button class="btn-soft" data-dtadd>新增</button></div></div>`;
+}
+function bindDayTodo(d) {
+  const el = $('#daySummary'), inp = el.querySelector('#dtNew');
+  const add = async () => { const t = inp.value.trim(); if (!t) return; if (!S.me) return pickMe(); inp.value = '';
+    await Store.put({ kind: 'dayTodo', date: d, text: t, done: false }); renderDaySummary(); $('#dtNew')?.focus(); };
+  el.querySelector('[data-dtadd]').onclick = add;
+  inp.onkeydown = e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); add(); } };
+  el.querySelectorAll('[data-dtdone]').forEach(c => c.onchange = async () => { const r = Store.of('dayTodo').find(x => x.id === c.dataset.dtdone); if (!r) return;
+    await Store.put({ ...r, done: c.checked, doneBy: c.checked ? S.me : '' }); renderDaySummary(); });
+  el.querySelectorAll('[data-dtdel]').forEach(b => b.onclick = async () => { const r = Store.of('dayTodo').find(x => x.id === b.dataset.dtdel);
+    if (r && confirm(`刪除「${r.text}」？`)) { await Store.del(r.id); renderDaySummary(); } });
 }
 function openSummary() {
   const d = S.day, rec = Store.of('summary').find(r => r.date === d) || {};

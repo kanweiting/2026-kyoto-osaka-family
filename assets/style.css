@@ -463,3 +463,10 @@ hr.soft { border: 0; border-top: 1px solid var(--line); margin: 10px 0; }
 @keyframes swipeL { from { transform: translateX(36px); opacity: .3; } to { transform: none; opacity: 1; } }
 @keyframes swipeR { from { transform: translateX(-36px); opacity: .3; } to { transform: none; opacity: 1; } }
 .wrap.swipe-l { animation: swipeL .22s ease-out; } .wrap.swipe-r { animation: swipeR .22s ease-out; }
+
+/* 每天的待辦 */
+.day-todo { margin-top: 10px; border-top: 1px dashed var(--line); padding-top: 8px; }
+.day-todo .dt-h { display: flex; justify-content: space-between; align-items: baseline; padding: 2px 2px 4px; }
+.day-todo .todo-row label span { overflow-wrap: anywhere; }
+.day-todo .todo-row > .small { flex: none; margin-left: 6px; }
+.day-todo .todo-add { padding: 0 2px 4px; } .day-todo .todo-add .btn-soft { flex: none; white-space: nowrap; padding: 8px 14px; }
