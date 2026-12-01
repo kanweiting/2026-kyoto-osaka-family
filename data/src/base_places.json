@@ -1153,7 +1153,8 @@
 "votes": 0,
 "voters": [],
 "src": [
-"seed"
+"seed",
+"web"
 ],
 "sharedBy": [],
 "rating": null,
@@ -1169,6 +1170,11 @@
 "src": "web",
 "by": "網路整理",
 "text": "大階梯燈飾聖誕版2026/12/1～12/25（ジョルダン） / 大階梯15:00～22:00、空中徑路17:00～22:00，免費 / 官網2026年表列12/26～31為Winter season"
+},
+{
+"src": "ig",
+"by": "IG 已儲存",
+"text": "2F＝南北自由通路"
 }
 ],
 "access": {
@@ -1185,7 +1191,18 @@
 {
 "name": "京都駅ビル 大階段グラフィカルイルミネーション（官方）",
 "url": "https://www.kyoto-station-building.co.jp/graphical_illumination"
+},
+{
+"name": "IG 已儲存：@jiejourneys",
+"url": "https://www.instagram.com/reel/DeUJBAUtavI/"
 }
+],
+"lists": [
+"IG 已儲存"
+],
+"aliases": [
+"京都車站",
+"京都駅"
 ]
 },
 {
@@ -3689,7 +3706,7 @@
 "type": "購物",
 "subcat": "",
 "closed": "",
-"note": "",
+"note": "大阪站上方兩棟相連，近500店；買到Haruta鞋",
 "price": "",
 "address": "",
 "lat": 34.7028866,
@@ -3701,7 +3718,8 @@
 "votes": 0,
 "voters": [],
 "src": [
-"mymaps"
+"mymaps",
+"web"
 ],
 "sharedBy": [],
 "comments": [
@@ -3709,6 +3727,16 @@
 "src": "gmaps",
 "by": "2024 大阪京都行（帶桂圓）",
 "text": "圖層：梅田"
+},
+{
+"src": "ig",
+"by": "IG 已儲存",
+"text": "close to 500 shops combined"
+},
+{
+"src": "threads",
+"by": "Threads 按讚",
+"text": "JR大阪站北側可以逛LUCA、GRAND FRONT、LINKS UMEDA"
 }
 ],
 "rating": null,
@@ -3716,7 +3744,25 @@
 "fromList": false,
 "area": "大阪梅田",
 "lists": [
-"2024 大阪京都行（帶桂圓）"
+"2024 大阪京都行（帶桂圓）",
+"IG 已儲存",
+"Threads 按讚"
+],
+"links": [
+{
+"name": "IG 已儲存：@a.late.checkout",
+"url": "https://www.instagram.com/reel/DeSH8YJh57J/"
+},
+{
+"name": "Threads 按讚：@jiangyuxuan766",
+"url": "https://www.threads.com/@jiangyuxuan766/post/DgOV_paksV9"
+}
+],
+"aliases": [
+"LUCUA osaka",
+"ルクア大阪",
+"LUCA",
+"ルクア"
 ]
 },
 {
@@ -10575,6 +10621,21 @@
 "src": "web",
 "by": "網路整理",
 "text": "入場免費，空中庭園展望台另收費 / 阪急大阪梅田站步行9分"
+},
+{
+"src": "web",
+"by": "Threads 按讚",
+"text": "DAY2：環球影城全天暢玩→梅田看夜景"
+},
+{
+"src": "web",
+"by": "Threads 按讚",
+"text": "梅田藍天大廈（1.5小時）"
+},
+{
+"src": "threads",
+"by": "Threads 按讚",
+"text": "11/13~12/25 梅田藍天大廈聖誕市集"
 }
 ],
 "rating": null,
@@ -10583,7 +10644,9 @@
 "area": "大阪梅田",
 "indoor": false,
 "lists": [
-"網路整理"
+"網路整理",
+"IG 已儲存",
+"Threads 按讚"
 ],
 "access": {
 "stroller": "",
@@ -10594,7 +10657,48 @@
 {
 "name": "梅田スカイビル UMEDA SKY BUILDING Christmas 2026",
 "url": "https://www.skybldg.co.jp/event/xmas"
+},
+{
+"name": "IG 已儲存：@oyasumi73i",
+"url": "https://www.instagram.com/reel/DeolZTTvEBd/"
+},
+{
+"name": "IG 已儲存：@maazitravel_official",
+"url": "https://www.instagram.com/p/Df9XsVcE0CU/"
+},
+{
+"name": "IG 已儲存：@roy_letsgo",
+"url": "https://www.instagram.com/reel/Df7FPlztvB4/"
+},
+{
+"name": "Threads 按讚：@three668888",
+"url": "https://www.threads.com/@three668888/post/DgCOI42jeHj"
+},
+{
+"name": "Threads 按讚：@pbflying",
+"url": "https://www.threads.com/@pbflying/post/Df7J4lGGYX4"
+},
+{
+"name": "Threads 按讚：@japanmarket2025",
+"url": "https://www.threads.com/@japanmarket2025/post/Df_zKPtEh88"
+},
+{
+"name": "Threads 按讚：@japanmarket2025",
+"url": "https://www.threads.com/@japanmarket2025/post/Df9LoZRoUJl"
+},
+{
+"name": "Threads 按讚：@japanmarket2025",
+"url": "https://www.threads.com/@japanmarket2025/post/DfRGzZqoQii"
+},
+{
+"name": "Threads 按讚：@japanmarket2025",
+"url": "https://www.threads.com/@japanmarket2025/post/DfQ5MvGE8Li"
 }
+],
+"aliases": [
+"梅田スカイビル Christmas 2026",
+"梅田スカイビル",
+"梅田藍天大廈聖誕市集"
 ]
 },
 {
@@ -15277,78 +15381,6 @@
 {
 "name": "IG 已儲存：@todolists_jp",
 "url": "https://www.instagram.com/reel/DgAFXdSTePz/"
-}
-]
-},
-{
-"id": "w_ig_71",
-"name": "梅田スカイビル Christmas 2026",
-"name_en": "",
-"name_ja": "梅田スカイビル",
-"type": "景點",
-"subcat": "聖誕市集/燈飾",
-"closed": "",
-"note": "德式聖誕市集＋巨樹與聲光秀，至12/25",
-"price": "",
-"address": "大阪市北区大淀中1-1-88",
-"lat": 34.7052872,
-"lng": 135.4896527,
-"approx": false,
-"map": "https://www.google.com/maps/search/?api=1&query=%E6%A2%85%E7%94%B0%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%93%E3%83%AB",
-"ig": [],
-"threads": [],
-"votes": 0,
-"voters": [],
-"src": [
-"web"
-],
-"sharedBy": [],
-"comments": [
-{
-"src": "web",
-"by": "Threads 按讚",
-"text": "DAY2：環球影城全天暢玩→梅田看夜景"
-},
-{
-"src": "web",
-"by": "Threads 按讚",
-"text": "梅田藍天大廈（1.5小時）"
-}
-],
-"rating": null,
-"ratingCount": null,
-"fromList": false,
-"area": "大阪梅田",
-"indoor": false,
-"lists": [
-"IG 已儲存",
-"Threads 按讚"
-],
-"access": {
-"stroller": "",
-"nursing": null,
-"note": ""
-},
-"links": [
-{
-"name": "IG 已儲存：@oyasumi73i",
-"url": "https://www.instagram.com/reel/DeolZTTvEBd/"
-},
-{
-"name": "IG 已儲存：@maazitravel_official",
-"url": "https://www.instagram.com/p/Df9XsVcE0CU/"
-},
-{
-"name": "IG 已儲存：@roy_letsgo",
-"url": "https://www.instagram.com/reel/Df7FPlztvB4/"
-},
-{
-"name": "Threads 按讚：@three668888",
-"url": "https://www.threads.com/@three668888/post/DgCOI42jeHj"
-},
-{
-"name": "Threads 按讚：@pbflying",
-"url": "https://www.threads.com/@pbflying/post/Df7J4lGGYX4"
 }
 ]
 },
@@ -22186,56 +22218,6 @@
 ]
 },
 {
-"id": "w_ig_215",
-"name": "LUCUA osaka",
-"name_en": "",
-"name_ja": "ルクア大阪",
-"type": "購物",
-"subcat": "百貨/Haruta鞋",
-"closed": "",
-"note": "大阪站上方兩棟相連，近500店；買到Haruta鞋",
-"price": "",
-"address": "",
-"lat": 34.7028866,
-"lng": 135.4953236,
-"approx": false,
-"map": "https://www.google.com/maps/search/?api=1&query=%E3%83%AB%E3%82%AF%E3%82%A2%E5%A4%A7%E9%98%AA",
-"ig": [],
-"threads": [],
-"votes": 0,
-"voters": [],
-"src": [
-"web"
-],
-"sharedBy": [],
-"comments": [
-{
-"src": "ig",
-"by": "IG 已儲存",
-"text": "close to 500 shops combined"
-}
-],
-"rating": null,
-"ratingCount": null,
-"fromList": false,
-"area": "大阪梅田",
-"indoor": false,
-"lists": [
-"IG 已儲存"
-],
-"access": {
-"stroller": "",
-"nursing": null,
-"note": ""
-},
-"links": [
-{
-"name": "IG 已儲存：@a.late.checkout",
-"url": "https://www.instagram.com/reel/DeSH8YJh57J/"
-}
-]
-},
-{
 "id": "w_ig_216",
 "name": "Bread, Espresso and Sakaisuji Club",
 "name_en": "",
@@ -25042,56 +25024,6 @@
 {
 "name": "Threads 按讚：@roolez553",
 "url": "https://www.threads.com/@roolez553/post/Dfry2TyGNYN"
-}
-]
-},
-{
-"id": "w_ig_276",
-"name": "京都車站",
-"name_en": "",
-"name_ja": "京都駅",
-"type": "其他",
-"subcat": "交通樞紐",
-"closed": "",
-"note": "北側中央口、南側八条口，2F南北自由通路互通",
-"price": "",
-"address": "",
-"lat": 34.985849,
-"lng": 135.7587667,
-"approx": false,
-"map": "https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E9%83%BD%E9%A7%85",
-"ig": [],
-"threads": [],
-"votes": 0,
-"voters": [],
-"src": [
-"web"
-],
-"sharedBy": [],
-"comments": [
-{
-"src": "ig",
-"by": "IG 已儲存",
-"text": "2F＝南北自由通路"
-}
-],
-"rating": null,
-"ratingCount": null,
-"fromList": false,
-"area": "京都站/梅小路",
-"indoor": false,
-"lists": [
-"IG 已儲存"
-],
-"access": {
-"stroller": "",
-"nursing": null,
-"note": ""
-},
-"links": [
-{
-"name": "IG 已儲存：@jiejourneys",
-"url": "https://www.instagram.com/reel/DeUJBAUtavI/"
 }
 ]
 },
@@ -31568,56 +31500,6 @@
 ]
 },
 {
-"id": "w_hreads_18",
-"name": "LUCA",
-"name_en": "",
-"name_ja": "ルクア",
-"type": "購物",
-"subcat": "商場",
-"closed": "",
-"note": "JR大阪站北側",
-"price": "",
-"address": "",
-"lat": 34.7028866,
-"lng": 135.4953236,
-"approx": false,
-"map": "https://www.google.com/maps/search/?api=1&query=%E3%83%AB%E3%82%AF%E3%82%A2",
-"ig": [],
-"threads": [],
-"votes": 0,
-"voters": [],
-"src": [
-"web"
-],
-"sharedBy": [],
-"comments": [
-{
-"src": "threads",
-"by": "Threads 按讚",
-"text": "JR大阪站北側可以逛LUCA、GRAND FRONT、LINKS UMEDA"
-}
-],
-"rating": null,
-"ratingCount": null,
-"fromList": false,
-"area": "大阪梅田",
-"indoor": false,
-"lists": [
-"Threads 按讚"
-],
-"access": {
-"stroller": "",
-"nursing": null,
-"note": ""
-},
-"links": [
-{
-"name": "Threads 按讚：@jiangyuxuan766",
-"url": "https://www.threads.com/@jiangyuxuan766/post/DgOV_paksV9"
-}
-]
-},
-{
 "id": "w_hreads_19",
 "name": "LINKS UMEDA",
 "name_en": "",
@@ -34478,68 +34360,6 @@
 {
 "name": "Threads 按讚：@todolists_jp",
 "url": "https://www.threads.com/@todolists_jp/post/DgBc1ZLmYqp"
-}
-]
-},
-{
-"id": "w_hreads_74",
-"name": "梅田藍天大廈聖誕市集",
-"name_en": "",
-"name_ja": "",
-"type": "景點",
-"subcat": "聖誕市集",
-"closed": "",
-"note": "11/13~12/25 德式聖誕市集",
-"price": "",
-"address": "",
-"lat": 34.7052872,
-"lng": 135.4896527,
-"approx": false,
-"map": "https://www.google.com/maps/search/?api=1&query=%E6%A2%85%E7%94%B0%E8%97%8D%E5%A4%A9%E5%A4%A7%E5%BB%88%E8%81%96%E8%AA%95%E5%B8%82%E9%9B%86",
-"ig": [],
-"threads": [],
-"votes": 0,
-"voters": [],
-"src": [
-"web"
-],
-"sharedBy": [],
-"comments": [
-{
-"src": "threads",
-"by": "Threads 按讚",
-"text": "11/13~12/25 梅田藍天大廈聖誕市集"
-}
-],
-"rating": null,
-"ratingCount": null,
-"fromList": false,
-"area": "大阪梅田",
-"indoor": false,
-"lists": [
-"Threads 按讚"
-],
-"access": {
-"stroller": "",
-"nursing": null,
-"note": ""
-},
-"links": [
-{
-"name": "Threads 按讚：@japanmarket2025",
-"url": "https://www.threads.com/@japanmarket2025/post/Df_zKPtEh88"
-},
-{
-"name": "Threads 按讚：@japanmarket2025",
-"url": "https://www.threads.com/@japanmarket2025/post/Df9LoZRoUJl"
-},
-{
-"name": "Threads 按讚：@japanmarket2025",
-"url": "https://www.threads.com/@japanmarket2025/post/DfRGzZqoQii"
-},
-{
-"name": "Threads 按讚：@japanmarket2025",
-"url": "https://www.threads.com/@japanmarket2025/post/DfQ5MvGE8Li"
 }
 ]
 },
