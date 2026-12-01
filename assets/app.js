@@ -419,22 +419,25 @@ function openAccess(id) {
     });
   draw();
 }
+const SUGGEST_SFX = '（建議，可拖拉、改時間或刪除）';
 function openAddPlan(id, rec) {
-  const p = byId[id], F = { date: rec?.date || S.day || trip.dates[0], time: rec?.time || '', slot: rec?.slot || (p.type === '咖啡/甜點' ? '下午' : p.type === 'Bar/居酒屋' ? 'BAR' : p.type === '景點' ? '景點' : '午餐') };
+  const p = byId[id], F = { note: (rec?.note || '').replace(SUGGEST_SFX, ''), date: rec?.date || S.day || trip.dates[0], time: rec?.time || '', slot: rec?.slot || (p.type === '咖啡/甜點' ? '下午' : p.type === 'Bar/居酒屋' ? 'BAR' : p.type === '景點' ? '景點' : '午餐') };
   const draw = () => openSheet(`<h2>${rec ? '調整行程' : '加入行程'}</h2><div class="sub">${h(p.name)}</div>
     <div class="field"><span class="field-label">哪一天</span><div class="chips">${trip.dates.map(d => `<button class="chip ${d === F.date ? 'on' : ''}" data-d="${d}">D${dayNo(d)} ${dayLabel(d)}</button>`).join('')}</div>
       ${closedDays(p).includes(F.date) ? '<div class="badge warn" style="margin-top:8px">⚠️ 這天公休</div>' : ''}</div>
     <div class="field"><span class="field-label">時段</span><div class="chips">${SLOTS.map(s => `<button class="chip ${s === F.slot ? 'on' : ''}" data-s="${s}">${s}</button>`).join('')}</div></div>
     <div class="field"><label for="ptime">時間（選填）</label><input class="input" id="ptime" type="time" value="${h(F.time)}"></div>
+    <div class="field"><label for="pnote">備註（選填，兩人手機都看得到）</label><textarea class="input" id="pnote" rows="3" maxlength="300" placeholder="例：要先訂位、點招牌親子丼、帶零錢">${h(F.note)}</textarea></div>
     <div class="form-foot"><button class="btn" data-save>${rec ? '儲存' : '加入 D' + dayNo(F.date)}</button>${rec ? '<button class="btn danger" data-del>從行程移除</button>' : ''}</div>`,
     el => {
-      el.querySelectorAll('[data-d]').forEach(b => b.onclick = () => { F.date = b.dataset.d; F.time = el.querySelector('#ptime').value; draw(); });
-      el.querySelectorAll('[data-s]').forEach(b => b.onclick = () => { F.slot = b.dataset.s; F.time = el.querySelector('#ptime').value; draw(); });
+      const keepF = () => { F.time = el.querySelector('#ptime').value; F.note = el.querySelector('#pnote').value; };
+      el.querySelectorAll('[data-d]').forEach(b => b.onclick = () => { keepF(); F.date = b.dataset.d; draw(); });
+      el.querySelectorAll('[data-s]').forEach(b => b.onclick = () => { keepF(); F.slot = b.dataset.s; draw(); });
       el.querySelector('[data-save]').onclick = async () => {
-        F.time = el.querySelector('#ptime').value;
+        keepF();
         if (rec && !rec.mine) await Store.put({ kind: 'planHide', key: rec._k });   // 內建項目：藏起原本的、另存一筆
         const base = rec?.mine ? { id: rec.id, createdAt: rec.createdAt, createdBy: rec.createdBy, fromTrip: rec.fromTrip } : rec ? { fromTrip: true } : {};
-        await Store.put({ ...base, kind: 'plan', place: id, date: F.date, time: F.time, slot: F.slot, note: rec?.note || '' });
+        await Store.put({ ...base, kind: 'plan', place: id, date: F.date, time: F.time, slot: F.slot, note: F.note.trim() });
         closeSheet(); S.day = F.date; toast(`已排進 D${dayNo(F.date)}`); render();
       };
       const del = el.querySelector('[data-del]'); if (del) del.onclick = async () => { await removeItem(rec); closeSheet(); toast(`已從 D${dayNo(rec.date)} 移除`); render(); };
@@ -642,7 +645,7 @@ function renderPlan() {
           <div class="tl-time">${h(it.time || '')}${it.time ? ' · ' : ''}${h(it.slot || '')}</div>
           <h4>${t.icon} ${h(p.name)}</h4>
           <div class="meta"><span>${h(p.subcat || p.type)}</span><span>${h(p.area)}</span>${it.fromSheet ? '<span>📄 Sheet</span>' : it.mine && !it.fromTrip ? `<span>由 ${h(memberName(it.createdBy))} 加入</span>` : ''}</div>
-          <div class="tags" style="display:flex;gap:4px;flex-wrap:wrap;margin-top:6px">${accBadge(p)}${it.note ? `<span class="badge warn">📝 ${h(it.note)}</span>` : ''}${cd ? '<span class="badge warn">⚠️ 今天公休</span>' : ''}</div>
+          <div class="tags" style="display:flex;gap:4px;flex-wrap:wrap;margin-top:6px">${accBadge(p)}${it.note ? `<span class="badge warn" data-pedit-tl="${h(it._k)}" role="button">📝 ${h(it.note.replace(SUGGEST_SFX, ''))}</span>` : `<span class="badge" data-pedit-tl="${h(it._k)}" role="button">＋ 備註</span>`}${cd ? '<span class="badge warn">⚠️ 今天公休</span>' : ''}</div>
         </div></div></li>`);
       if (p.lat) prev = p;
     } else {
